@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Editorial Indulgence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&amp;family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#ffd9e4",
+                      "tertiary-container": "#efc5b9",
+                      "error-container": "#ffdad6",
+                      "background": "#fcf9f4",
+                      "on-primary-fixed": "#2f121e",
+                      "tertiary-fixed": "#ffdbd0",
+                      "primary": "#7a5461",
+                      "inverse-primary": "#eabac9",
+                      "primary-fixed-dim": "#eabac9",
+                      "on-primary": "#ffffff",
+                      "on-secondary-fixed": "#001f2b",
+                      "secondary-fixed-dim": "#abcbdd",
+                      "inverse-on-surface": "#f3f0eb",
+                      "primary-container": "#f2c1d1",
+                      "on-secondary-fixed-variant": "#2c4b59",
+                      "tertiary-fixed-dim": "#e7bdb1",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#dcdad5",
+                      "secondary-container": "#c7e7fa",
+                      "surface-container-low": "#f6f3ee",
+                      "surface-tint": "#7a5461",
+                      "secondary": "#446272",
+                      "on-secondary-container": "#4a6878",
+                      "on-primary-fixed-variant": "#603c4a",
+                      "tertiary": "#77574d",
+                      "on-primary-container": "#724d5a",
+                      "surface-variant": "#e5e2dd",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed-variant": "#5d4037",
+                      "outline-variant": "#d3c2c6",
+                      "surface-container": "#f0ede9",
+                      "on-tertiary-fixed": "#2c160e",
+                      "surface": "#fcf9f4",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e5e2dd",
+                      "inverse-surface": "#31302d",
+                      "surface-bright": "#fcf9f4",
+                      "on-surface": "#1c1c19",
+                      "outline": "#817477",
+                      "on-surface-variant": "#4f4447",
+                      "on-tertiary-container": "#6f5047",
+                      "secondary-fixed": "#c7e7fa",
+                      "on-background": "#1c1c19",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#ebe8e3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Noto Serif"
+                      ],
+                      "body": [
+                              "Manrope"
+                      ],
+                      "label": [
+                              "Manrope"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        h1, h2, h3, h4, h5, h6, .font-headline {
+            font-family: 'Noto Serif', serif;
+        }
+        .glass-panel {
+            background: rgba(252, 249, 244, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+      </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-8 bg-[#fcf9f4]/70 backdrop-blur-xl">
+<a class="text-3xl font-serif italic tracking-tight text-[#7a5461]" href="#">Editorial Indulgence</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#1c1c19] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Home</a>
+<a class="text-[#1c1c19] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Menu</a>
+<a class="text-[#1c1c19] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Locations</a>
+<a class="text-[#7a5461] border-b-2 border-[#f2c1d1] pb-1 font-serif text-lg italic tracking-tight hover:opacity-100 transition-all duration-500 scale-95 duration-300 ease-in-out" href="#">About</a>
+<a class="text-[#1c1c19] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Contact</a>
+</div>
+<button class="hidden md:block rounded-full bg-primary text-on-primary px-6 py-2 text-sm font-medium hover:bg-on-primary-container transition-colors duration-300">Order Now</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</nav>
+<main class="flex-grow pt-32">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center justify-center overflow-hidden px-6 md:px-12">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-surface/40 via-surface/80 to-surface z-10"></div>
+<img alt="Baking ingredients" class="w-full h-full object-cover object-center opacity-80" data-alt="Artisanal bakery scene, flour dusted wooden table, warm morning light streaming through window, soft focus background, elegant baking tools" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANkNYkMrCdSijn26cy55FCRHh7yiOz69Psv9UULmbhN6JImASbCWXEqnI7uLkiDpV3l0pBVrYroqLoEkSBz9Kpy1Lty2hLCooTeDKhoTNDHEQv67SPAzP6Puzj1KsDBCJWjspd1cS-zcm87dCdTdkKSyBIiWntDNMqxn4xr8tYjgAh328gR0OyhRCxDjlrUA4r7sVUmjERlXOl_yNdkSYY8zPeLv9JyALg8nkyu7lFjgBc1JNN2nQ_zRPSLfdODgpRlonzUZASCRo"/>
+</div>
+<div class="relative z-20 max-w-4xl mx-auto text-center mt-24">
+<span class="block text-primary-container font-label uppercase tracking-[0.2em] text-xs mb-6">Our Heritage</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-on-surface mb-8 leading-[1.1] italic">Crafted with <br/><span class="text-primary">Devotion.</span></h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto leading-relaxed font-light">
+                    Every confection is a chapter in our story. A dedication to the art of pastry, where patience meets premium ingredients to create moments of pure indulgence.
+                </p>
+</div>
+</section>
+<!-- The Philosophy -->
+<section class="py-24 md:py-32 px-6 md:px-12 bg-surface-container-low relative">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="absolute -inset-4 bg-primary-fixed/30 rounded-2xl -z-10 blur-2xl"></div>
+<img alt="Kneading dough" class="w-full aspect-[4/5] object-cover rounded-xl shadow-[0_32px_64px_-12px_rgba(28,28,25,0.1)]" data-alt="Close up of hands kneading dough on marble countertop, warm moody lighting, flour dusting, rustic elegant aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_DGmUuiGqIDmUGdZkzuIT2OjwkDMQrsZgHVVZVjqXK0NTLnkrPWCJEqW0WCUyLiknYUqMZU79aUVZd9qEuAnIKr1V1f4Uwa5RyloxwJxfqqsJf3QMAKoFbCgI_kD64Vfg59brLyLeoi9e748wxhNPvFRRvsgnylsNAmrNpzUp_NwAEWOxlPU8TW3XV6DjawK_krt17aS1Fdwcv6VcoCW2THwt-Kd3syKq-651RdqUWkE5G2RmccoXfHv_lFIyW_ojGEU_4rAwKJI"/>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-secondary-container rounded-full mix-blend-multiply blur-xl opacity-60"></div>
+</div>
+<div class="order-1 md:order-2 pl-0 md:pl-12">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-8 italic">The 'Made with Love' Philosophy</h2>
+<div class="space-y-8 font-body text-base text-on-surface-variant leading-loose font-light">
+<p>
+                            We believe that true luxury is found in the details. It's the meticulous sourcing of Madagascar vanilla beans, the perfect tempering of single-origin chocolate, and the quiet patience required for a perfect rise.
+                        </p>
+<p class="pl-8 border-l border-outline-variant/30 text-lg text-primary italic font-serif">
+                            "Our kitchen is a sanctuary where time slows down, allowing flavors to develop their deepest complexities."
+                        </p>
+<p>
+                            Industrial production compromises soul. Here, hands touch every element. We don't just bake; we compose. Every tart, every croissant, every delicate entremet is handled with an almost reverence for the craft.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Ingredient Showcase -->
+<section class="py-24 px-6 md:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-4">Uncompromising Ingredients</h2>
+<p class="font-body text-on-surface-variant max-w-xl mx-auto font-light">We scour the globe for elements that elevate our creations from merely sweet to truly extraordinary.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Item 1 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container-lowest aspect-[3/4]">
+<img alt="Vanilla Beans" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of fresh organic vanilla beans and pods on soft linen, natural window light, elegant minimalist composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrsvjG4-305fRhX0TqpvvhCZu-l5e1CUX3O4-gBzPc5U6ixWEgFkRVjR2RKb0bPPddkqJWYQj7UQhtlSr-fgQjzElxuNh_eDMhAsUANYuO20RX_dwheopICYLfBJu7sf3ZoAJA0yzirJGdcKqj9ngm13RTRQgtf1nj-do90azCxBALBy0a1C5CTp8a7Zl6vVxzAa7MUF3h6tEpWnFFxFgCmrFsixV_zJVgjIardw0srV0C8pojVpykESAyq3qpsOpgHF9bE64zz90"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="text-primary-container font-label uppercase tracking-widest text-[10px] block mb-2">Madagascar</span>
+<h3 class="font-headline text-2xl text-surface mb-2">Bourbon Vanilla</h3>
+</div>
+</div>
+<!-- Item 2 (Offset) -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container-lowest aspect-[3/4] md:translate-y-12">
+<img alt="Dark Chocolate" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Rich dark chocolate chunks scattered on marble, warm ambient lighting, high contrast, decadent mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl2R5_e0pc_qizLn3A-5RTyIPNS97bhWixHB1ygMb6LAZ-yRGcSVWEQLLpzAh3HB4TgPI4YcFYvRh-ELioAV04oALE7rKdnUFkyHo92bUVKMPWLxcchxvanICsr0xb4gwdC5tHM1pplGhegQt1HZd7KxdA5Sw3APzUXHxU6dbUoqHuSesyI4hf9iNYZveuJtQXbP1eCEeM4n7lPf0XgzHLUdVg6O2bhSx-XFzMmu6bPRihpltjyHksZ5VD3qQOfh8NFn7WNrj8YGs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="text-secondary-fixed font-label uppercase tracking-widest text-[10px] block mb-2">Ecuador</span>
+<h3 class="font-headline text-2xl text-surface mb-2">Single-Origin Cacao</h3>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group relative rounded-xl overflow-hidden bg-surface-container-lowest aspect-[3/4]">
+<img alt="Fresh Berries" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Fresh vibrant red berries, strawberries and raspberries with water droplets, soft bright lighting, fresh organic feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDbRIP8m6PoZ7W2jg3OUPjHNfFOQYLvzL0W0OfAv2zBjJoqTdyzO6dmzuK0i2Jpqw_wV-d-YtoAZ8WNC5XvZAev6Kn_MFp2YBzAYn3VpS21ei4oqnbDYedn3DNXHgE2fFJgZ_47xHYR_yHAlKkREZq6Xtafafei1wfIhR_CjlYPR3m1Vy0xscV4guVOZtPz8nFREUH3uCl9Nbft74mmLM6ymn58zb_18e6R6ggdg_1sYqNzhNuympIbsVTnbAmzsxwdWnzqv_YTYU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="text-primary-container font-label uppercase tracking-widest text-[10px] block mb-2">Local Farms</span>
+<h3 class="font-headline text-2xl text-surface mb-2">Seasonal Berries</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Callout -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-low text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline text-3xl md:text-5xl text-primary mb-8 italic">Experience the Indulgence</h2>
+<p class="font-body text-on-surface-variant mb-12 font-light text-lg">We invite you to taste the dedication in every bite. Visit our patisserie or have our creations delivered to your door.</p>
+<a class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-8 py-4 text-sm font-medium hover:bg-on-primary-container transition-colors duration-300" href="#">
+                    Explore Our Menu
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 px-12 flex flex-col md:flex-row justify-between items-center gap-8 border-t border-[#d3c2c6]/10 bg-[#f6f3ee]">
+<div class="text-xl font-serif italic text-[#7a5461]">Editorial Indulgence</div>
+<div class="flex gap-6">
+<a class="text-[#1c1c19] opacity-40 font-sans text-[11px] uppercase tracking-[0.1em] hover:opacity-100 transition-opacity duration-300" href="#">Privacy</a>
+<a class="text-[#1c1c19] opacity-40 font-sans text-[11px] uppercase tracking-[0.1em] hover:opacity-100 transition-opacity duration-300" href="#">Press</a>
+<a class="text-[#1c1c19] opacity-40 font-sans text-[11px] uppercase tracking-[0.1em] hover:opacity-100 transition-opacity duration-300" href="#">Terms</a>
+<a class="text-[#1c1c19] opacity-40 font-sans text-[11px] uppercase tracking-[0.1em] hover:opacity-100 transition-opacity duration-300" href="#">Instagram</a>
+</div>
+<div class="text-[#7a5461] font-sans text-[11px] uppercase tracking-[0.1em]">© 2024 Editorial Indulgence. Designed for the Curated Confection.</div>
+</footer>
+</body></html>

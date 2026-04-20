@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order &amp; Contact - Editorial Indulgence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-fixed": "#ffd9e4",
+                        "tertiary-container": "#efc5b9",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f4",
+                        "on-primary-fixed": "#2f121e",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary": "#7a5461",
+                        "inverse-primary": "#eabac9",
+                        "primary-fixed-dim": "#eabac9",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#001f2b",
+                        "secondary-fixed-dim": "#abcbdd",
+                        "inverse-on-surface": "#f3f0eb",
+                        "primary-container": "#f2c1d1",
+                        "on-secondary-fixed-variant": "#2c4b59",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dcdad5",
+                        "secondary-container": "#c7e7fa",
+                        "surface-container-low": "#f6f3ee",
+                        "surface-tint": "#7a5461",
+                        "secondary": "#446272",
+                        "on-secondary-container": "#4a6878",
+                        "on-primary-fixed-variant": "#603c4a",
+                        "tertiary": "#77574d",
+                        "on-primary-container": "#724d5a",
+                        "surface-variant": "#e5e2dd",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "outline-variant": "#d3c2c6",
+                        "surface-container": "#f0ede9",
+                        "on-tertiary-fixed": "#2c160e",
+                        "surface": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2dd",
+                        "inverse-surface": "#31302d",
+                        "surface-bright": "#fcf9f4",
+                        "on-surface": "#1c1c19",
+                        "outline": "#817477",
+                        "on-surface-variant": "#4f4447",
+                        "on-tertiary-container": "#6f5047",
+                        "secondary-fixed": "#c7e7fa",
+                        "on-background": "#1c1c19",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#ebe8e3"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Noto Serif', serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-8 bg-[#fcf9f4]/70 dark:bg-[#1c1c19]/70 backdrop-blur-xl transition-all duration-500 docked full-width top-0">
+<div class="text-3xl font-serif italic text-[#7a5461] dark:text-[#f2c1d1]">
+            Editorial Indulgence
+        </div>
+<nav class="hidden md:flex gap-8 items-center font-serif italic tracking-tight">
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Home</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Menu</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Locations</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">About</a>
+<a class="text-[#7a5461] dark:text-[#f2c1d1] border-b-2 border-[#f2c1d1] pb-1 font-serif scale-95 duration-300 ease-in-out" href="#">Contact</a>
+</nav>
+<button class="hidden md:block bg-primary text-on-primary rounded-full px-6 py-2 font-body text-sm hover:opacity-90 transition-opacity">
+            Order Now
+        </button>
+<button class="md:hidden text-[#7a5461]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-24 text-center">
+<h1 class="text-5xl md:text-7xl font-serif text-primary mb-6 italic tracking-tight">Inquire &amp; Indulge</h1>
+<p class="text-lg text-on-surface-variant font-body max-w-2xl mx-auto font-light">Whether you seek a bespoke creation for a special occasion or wish to bring our signature delights to your door, we are at your service.</p>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+<!-- Contact Form Area -->
+<div class="bg-surface-container-low p-8 md:p-12 rounded-xl">
+<h2 class="text-3xl font-serif text-primary mb-8">Send an Inquiry</h2>
+<form class="space-y-8 font-body">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:border-b-2 focus:ring-0 px-0 py-2 text-on-surface transition-colors peer placeholder-transparent" id="firstName" placeholder="First Name" type="text"/>
+<label class="absolute left-0 -top-3.5 text-sm text-secondary transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-on-surface-variant peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-sm peer-focus:text-secondary" for="firstName">First Name</label>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:border-b-2 focus:ring-0 px-0 py-2 text-on-surface transition-colors peer placeholder-transparent" id="lastName" placeholder="Last Name" type="text"/>
+<label class="absolute left-0 -top-3.5 text-sm text-secondary transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-on-surface-variant peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-sm peer-focus:text-secondary" for="lastName">Last Name</label>
+</div>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:border-b-2 focus:ring-0 px-0 py-2 text-on-surface transition-colors peer placeholder-transparent" id="email" placeholder="Email Address" type="email"/>
+<label class="absolute left-0 -top-3.5 text-sm text-secondary transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-on-surface-variant peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-sm peer-focus:text-secondary" for="email">Email Address</label>
+</div>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:border-b-2 focus:ring-0 px-0 py-2 text-on-surface transition-colors appearance-none" id="inquiryType">
+<option disabled="" selected="" value="">Select Inquiry Type</option>
+<option value="custom">Custom Cake Order</option>
+<option value="catering">Event Catering</option>
+<option value="general">General Question</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</div>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:border-b-2 focus:ring-0 px-0 py-2 text-on-surface transition-colors peer placeholder-transparent resize-none" id="message" placeholder="Your Message" rows="4"></textarea>
+<label class="absolute left-0 -top-3.5 text-sm text-secondary transition-all peer-placeholder-shown:text-base peer-placeholder-shown:text-on-surface-variant peer-placeholder-shown:top-2 peer-focus:-top-3.5 peer-focus:text-sm peer-focus:text-secondary" for="message">Your Message</label>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-8 py-3 font-body text-sm hover:bg-on-primary-container transition-colors w-full md:w-auto" type="button">
+                        Submit Inquiry
+                    </button>
+</form>
+</div>
+<!-- Ordering & Info Area -->
+<div class="flex flex-col gap-12">
+<!-- Image Accent -->
+<div class="w-full h-64 md:h-80 rounded-lg overflow-hidden bg-surface-container">
+<img alt="Delicate pink macarons scattered on a minimalist light marble surface" class="w-full h-full object-cover object-center mix-blend-multiply opacity-90" data-alt="Delicate pink macarons scattered on a minimalist light marble surface, soft natural lighting, high-end editorial food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRomkewL6kLgmCRXpnTmeC02YHR9SEQx_X8Z28cL6w0LB4zNtTJXY9_bF-jYnBaZJbuRxC9NuHohzj0e44zCsfa3imGmwGJhKwbTOwufH3-NZFAm2BHHd3yMAUVCzq36e87t0ZUjwfkr6F-cOyc8K_WSnzwukyF9-zg-cQKXgGqmnFHQT84lNpe9Yu5JKT2iJ2FFz_1Pu7fPEElklEpx3xGNmuZvVajRm9r5o-2GA9M5RhpobUjAnY2cT1LS4BLMBX_Kv35lBjVRs"/>
+</div>
+<!-- Delivery Partners -->
+<div class="bg-surface-container-highest p-8 rounded-xl border border-outline-variant/20">
+<h3 class="text-2xl font-serif text-primary mb-4">Direct Delivery</h3>
+<p class="text-on-surface-variant font-body mb-6 text-sm">Enjoy our curated confections from the comfort of your home. Available through select partners.</p>
+<div class="flex flex-wrap gap-4">
+<button class="flex items-center gap-2 bg-surface-container-lowest text-primary px-5 py-2.5 rounded-full border border-primary-container hover:bg-primary-fixed transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-lg" data-icon="local_mall">local_mall</span>
+                            UberEats
+                        </button>
+<button class="flex items-center gap-2 bg-surface-container-lowest text-primary px-5 py-2.5 rounded-full border border-primary-container hover:bg-primary-fixed transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-lg" data-icon="delivery_dining">delivery_dining</span>
+                            DoorDash
+                        </button>
+</div>
+</div>
+<!-- Contact Details -->
+<div>
+<h3 class="text-xl font-serif text-primary mb-4">Direct Contact</h3>
+<div class="space-y-3 text-on-surface-variant font-body text-sm">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="call">call</span>
+                            +1 (555) 123-4567
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="mail">mail</span>
+                            hello@editorialindulgence.com
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+                            124 Parisian Ave, Design District
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 px-12 flex flex-col md:flex-row justify-between items-center gap-8 border-t border-[#d3c2c6]/10 bg-[#f6f3ee] dark:bg-[#1c1c19] text-[#7a5461] dark:text-[#f2c1d1] font-sans text-[11px] uppercase tracking-[0.1em] tonal-shift-from-surface flat-no-shadows">
+<div class="text-xl font-serif italic text-[#7a5461]">
+            Editorial Indulgence
+        </div>
+<div class="flex gap-6 items-center">
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Privacy</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Press</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Terms</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Instagram</a>
+</div>
+<div class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-40">
+            © 2024 Editorial Indulgence. Designed for the Curated Confection.
+        </div>
+</footer>
+</body></html>

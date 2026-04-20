@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Indulgence - The Curated Confection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#ffd9e4",
+                        "tertiary-container": "#efc5b9",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f4",
+                        "on-primary-fixed": "#2f121e",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary": "#7a5461",
+                        "inverse-primary": "#eabac9",
+                        "primary-fixed-dim": "#eabac9",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#001f2b",
+                        "secondary-fixed-dim": "#abcbdd",
+                        "inverse-on-surface": "#f3f0eb",
+                        "primary-container": "#f2c1d1",
+                        "on-secondary-fixed-variant": "#2c4b59",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dcdad5",
+                        "secondary-container": "#c7e7fa",
+                        "surface-container-low": "#f6f3ee",
+                        "surface-tint": "#7a5461",
+                        "secondary": "#446272",
+                        "on-secondary-container": "#4a6878",
+                        "on-primary-fixed-variant": "#603c4a",
+                        "tertiary": "#77574d",
+                        "on-primary-container": "#724d5a",
+                        "surface-variant": "#e5e2dd",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "outline-variant": "#d3c2c6",
+                        "surface-container": "#f0ede9",
+                        "on-tertiary-fixed": "#2c160e",
+                        "surface": "#fcf9f4",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2dd",
+                        "inverse-surface": "#31302d",
+                        "surface-bright": "#fcf9f4",
+                        "on-surface": "#1c1c19",
+                        "outline": "#817477",
+                        "on-surface-variant": "#4f4447",
+                        "on-tertiary-container": "#6f5047",
+                        "secondary-fixed": "#c7e7fa",
+                        "on-background": "#1c1c19",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#ebe8e3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-12 py-8 bg-[#fcf9f4]/70 dark:bg-[#1c1c19]/70 backdrop-blur-xl transition-all duration-500">
+<div class="text-3xl font-serif italic text-[#7a5461] dark:text-[#f2c1d1]">Editorial Indulgence</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#7a5461] dark:text-[#f2c1d1] border-b-2 border-[#f2c1d1] pb-1 font-serif scale-95 duration-300 ease-in-out" href="#">Home</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Menu</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Locations</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">About</a>
+<a class="text-[#1c1c19] dark:text-[#fcf9f4] opacity-60 font-sans uppercase tracking-widest text-[10px] hover:opacity-100 hover:text-[#7a5461] transition-all duration-500" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-label text-sm tracking-[0.05rem] hover:bg-primary/90 transition-colors hidden md:block">Order Now</button>
+<button class="md:hidden text-on-surface"><span class="material-symbols-outlined text-3xl">menu</span></button>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center pt-32 px-6 lg:px-24 overflow-hidden">
+<!-- Abstract gradient background element -->
+<div class="absolute inset-0 z-0 opacity-30 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-colors-primary-container),_transparent_50%)]"></div>
+<div class="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-colors-secondary-container),_transparent_50%)]"></div>
+<div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+<div class="flex-1 text-center lg:text-left">
+<h1 class="font-headline text-5xl lg:text-7xl leading-tight text-on-surface mb-8">The Curated <br/><span class="italic text-primary">Confection</span></h1>
+<p class="font-body text-lg lg:text-xl text-on-surface-variant max-w-xl mx-auto lg:mx-0 mb-12 leading-relaxed">Where fine art meets the pastry arts. An editorial exploration of decadent textures, sophisticated flavors, and intentional indulgence.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label text-sm tracking-[0.05rem] hover:bg-primary/90 transition-colors w-full sm:w-auto">Explore the Menu</button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-full font-label text-sm tracking-[0.05rem] hover:bg-secondary-container/90 transition-colors w-full sm:w-auto">Reserve a Table</button>
+</div>
+</div>
+<div class="flex-1 w-full relative">
+<div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-surface-container shadow-[0_32px_64px_-12px_rgba(28,28,25,0.06)] transform lg:-rotate-2 transition-transform duration-700 hover:rotate-0">
+<img alt="Decadent plated dessert" class="object-cover w-full h-full" data-alt="High-end plated crepe dessert with fresh berries, powdered sugar dusting, soft natural side lighting, styled on a minimalist ceramic plate against a warm cream background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKavuyw1Bc3shKTCpyeLwjB06fLfqufnBitr1nurp3a7spiykUEHa7DV5t3y3uqBDWM_4sFU3NKLk6hWwHcb7RIBR1g8F8_Ff_LEWHVM1CqRsLGDQ6QHS_vuCSl22n0s4vdlJRKfuft97u-TXTXdRiVWCJOqWKjbqyBDb4ErikRICD8UnsrlEePok28m87TqR8ZFeqpvW60jajX7FnbDd20-XGWOnSwj9QqPptQqGJql1RRsFaodB7fkGRWssWeChpNjjKt3p7uK8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="block font-label text-xs tracking-[0.1em] text-primary uppercase mb-2">Featured</span>
+<h3 class="font-headline text-2xl text-on-surface">The Berry Mascarpone Crepe</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Gallery / Philosophy -->
+<section class="py-32 px-6 lg:px-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 items-center">
+<div class="md:col-span-5 md:col-start-2 order-2 md:order-1">
+<div class="aspect-[3/4] rounded-lg overflow-hidden relative">
+<img alt="Artisan Waffles" class="object-cover w-full h-full" data-alt="Artisanal Belgian waffles drizzled with warm maple syrup, topped with a quenelle of whipped cream, styled on a sophisticated matte plate with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgoS29WOUS_z6U3L5zxLDWpGVKrS5cPvr4mPJdHKRsv8jwaLzGZD3aPtBfwHXwbvvoHWKatRZX6EHqKHnaFsSjWN4AWTwJ7OcnbyA8qD4CkOvl0sEFo3QCnyAR9I3pvU-3bIfjYBRmw4fL34I1P1fmE9C5GKEfLBii-O5YIqYT1pO5Wk6JLCV2rn_YqZED9O-NGvYAiho2ItAN2CPduha3BHuy3dy8gYk20GGoqH0ZPrjENA85X28bknu-6eGyarfA_SNF_7u7EpA"/>
+</div>
+</div>
+<div class="md:col-span-5 order-1 md:order-2 pl-0 md:pl-12">
+<h2 class="font-headline text-4xl lg:text-5xl text-on-surface mb-6 italic">Architecture on a Plate</h2>
+<p class="font-body text-base text-on-surface-variant leading-relaxed mb-8">We believe dessert is a structural medium. Every element, from the crisp lattice of a fresh waffle to the slow cascade of dark chocolate ganache, is placed with architectural intent. No excessive sweetness, only balanced perfection.</p>
+<a class="inline-block font-label text-sm text-primary tracking-[0.05rem] border-b border-primary-container pb-1 hover:border-primary transition-colors" href="#">Discover Our Philosophy</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-20 px-12 flex flex-col md:flex-row justify-between items-center gap-8 bg-[#f6f3ee] dark:bg-[#1c1c19] text-[#7a5461] dark:text-[#f2c1d1]">
+<div class="text-xl font-serif italic text-[#7a5461]">Editorial Indulgence</div>
+<div class="font-sans text-[11px] uppercase tracking-[0.1em] text-[#1c1c19] dark:text-[#fcf9f4] opacity-40">
+            © 2024 Editorial Indulgence. Designed for the Curated Confection.
+        </div>
+<div class="flex gap-6">
+<a class="font-sans text-[11px] uppercase tracking-[0.1em] text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Privacy</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.1em] text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Press</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.1em] text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Terms</a>
+<a class="font-sans text-[11px] uppercase tracking-[0.1em] text-[#1c1c19] dark:text-[#fcf9f4] opacity-40 hover:opacity-100 transition-opacity duration-300" href="#">Instagram</a>
+</div>
+</footer>
+</body></html>
